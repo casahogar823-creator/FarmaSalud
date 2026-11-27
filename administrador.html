@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administrador - FarmaSalud</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h2>💊 FarmaSalud</h2>
+        </div>
+
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="productos.html">Productos</a>
+
+            <span id="zonaUsuario">
+                <a href="login.html">Iniciar sesión</a>
+                <a href="registro.html">Registrarse</a>
+            </span>
+        </nav>
+    </header>
+
+    <main class="contenedor-formulario">
+        <section class="formulario">
+            <h1>Panel de Administrador</h1>
+            <p>Bienvenido al sistema de FarmaSalud.</p>
+
+            <h3>Administrar farmacia</h3>
+
+            <button onclick="alert('Aquí administraremos los productos.')">
+                Gestionar productos
+            </button>
+
+            <button onclick="alert('Aquí revisaremos los pedidos.')">
+                Ver pedidos
+            </button>
+
+            <button onclick="cerrarSesion()">
+                Cerrar sesión
+            </button>
+        </section>
+    </main>
+
+    <script>
+        let usuario = JSON.parse(localStorage.getItem("usuarioActivo"));
+
+        let zona = document.getElementById("zonaUsuario");
+
+        if (usuario) {
+            zona.innerHTML = `
+                <a href="administrador.html">Mi cuenta</a>
+                <a href="#" onclick="cerrarSesion()">Cerrar sesión</a>
+            `;
+        }
+
+        function cerrarSesion() {
+            localStorage.removeItem("usuarioActivo");
+            alert("Sesión cerrada correctamente.");
+            window.location.href = "index.html";
+        }
+    </script>
+
+</body>
+</html>

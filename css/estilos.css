@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f8f6;
+    color: #333;
+}
+
+header {
+    background: #087f5b;
+    color: white;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #b7f7d8;
+}
+
+.bienvenida {
+    background: #e0f5ec;
+    padding: 110px 20px;
+    text-align: center;
+}
+
+.bienvenida h1 {
+    color: #087f5b;
+    font-size: 42px;
+    margin-bottom: 18px;
+}
+
+.bienvenida h2 {
+    margin-bottom: 18px;
+}
+
+.bienvenida p {
+    font-size: 18px;
+    margin-bottom: 28px;
+}
+
+.boton {
+    display: inline-block;
+    background: #087f5b;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.boton:hover {
+    background: #056044;
+}
+
+.servicios {
+    text-align: center;
+    padding: 60px 7%;
+}
+
+.servicios h2 {
+    color: #087f5b;
+    margin-bottom: 30px;
+}
+
+.tarjetas {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.tarjeta {
+    background: white;
+    padding: 30px;
+    width: 270px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000012;
+}
+
+.tarjeta h3 {
+    color: #087f5b;
+    margin-bottom: 15px;
+}
+
+footer {
+    background: #087f5b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}

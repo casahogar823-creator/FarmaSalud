@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro - FarmaSalud</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">💊 FarmaSalud</div>
+
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="productos.html">Productos</a>
+            <a href="login.html">Iniciar sesión</a>
+        </nav>
+    </header>
+
+    <main class="contenedor-formulario">
+        <div class="formulario">
+
+            <h1>Crear cuenta</h1>
+            <p>Regístrate en FarmaSalud</p>
+
+            <form id="formRegistro">
+
+                <label>Nombre completo</label>
+                <input type="text" id="nombre" required>
+
+                <label>Correo electrónico</label>
+                <input type="email" id="correo" required>
+
+                <label>Contraseña</label>
+                <input type="password" id="contrasena" required minlength="4">
+
+                <button type="submit" class="boton">
+                    Registrarme
+                </button>
+
+            </form>
+
+            <p>¿Ya tienes cuenta?
+                <a href="login.html">Iniciar sesión</a>
+            </p>
+
+        </div>
+    </main>
+
+    <script src="js/login.js"></script>
+
+</body>
+</html>

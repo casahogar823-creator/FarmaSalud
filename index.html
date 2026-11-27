@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FarmaSalud - Farmacia Virtual</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">💊 FarmaSalud</div>
+
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="productos.html">Productos</a>
+
+            <span id="zonaUsuario">
+                <a href="login.html">Iniciar sesión</a>
+                <a href="registro.html">Registrarse</a>
+            </span>
+        </nav>
+    </header>
+
+    <section class="bienvenida">
+        <h1>Bienvenido a FarmaSalud</h1>
+        <h2>Tu salud es nuestra prioridad</h2>
+
+        <p>
+            Encuentra productos de cuidado personal,
+            vitaminas y artículos de salud en un solo lugar.
+        </p>
+
+        <a href="productos.html" class="boton">Ver productos</a>
+    </section>
+
+    <section class="servicios">
+        <h2>¿Por qué elegir FarmaSalud?</h2>
+
+        <div class="tarjetas">
+
+            <div class="tarjeta">
+                <h3>💊 Productos</h3>
+                <p>Encuentra diferentes productos para tu bienestar.</p>
+            </div>
+
+            <div class="tarjeta">
+                <h3>🔍 Búsqueda fácil</h3>
+                <p>Busca rápidamente los productos disponibles.</p>
+            </div>
+
+            <div class="tarjeta">
+                <h3>🛒 Compras</h3>
+                <p>Agrega productos a tu carrito de compras.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 FarmaSalud - Proyecto universitario</p>
+    </footer>
+
+    <script>
+        let usuario = JSON.parse(localStorage.getItem("usuarioActivo"));
+        let zona = document.getElementById("zonaUsuario");
+
+        if (usuario) {
+            zona.innerHTML = `
+                <a href="${usuario.rol === "admin" ? "administrador.html" : "productos.html"}">Mi cuenta</a>
+                <a href="#" onclick="cerrarSesion()">Cerrar sesión</a>
+            `;
+        }
+
+        function cerrarSesion() {
+            localStorage.removeItem("usuarioActivo");
+            alert("Sesión cerrada correctamente.");
+            window.location.href = "index.html";
+        }
+    </script>
+
+</body>
+</html>
